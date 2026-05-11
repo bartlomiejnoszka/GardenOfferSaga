@@ -1,0 +1,22 @@
+{% extends '@EasyAdmin/page/content.html.twig' %}
+
+{% block content_title %}New garden offer{% endblock %}
+
+{% block main %}
+    <div class="content-panel">
+        <div class="content-panel-body">
+            {{ form_start(form) }}
+                {{ form_row(form.customerEmail) }}
+                {{ form_row(form.gardenAreaM2) }}
+                {{ form_row(form.sunExposure) }}
+                {{ form_row(form.soilType) }}
+                {{ form_row(form.style) }}
+
+                <div class="form-group mt-4">
+                    {{ form_widget(form.submit, { attr: { class: 'btn btn-primary' } }) }}
+                    <a class="btn btn-secondary" href="{{ path('admin') }}">Cancel</a>
+                </div>
+            {{ form_end(form) }}
+        </div>
+    </div>
+{% endblock %}
